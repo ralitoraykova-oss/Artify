@@ -1,0 +1,10 @@
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.exe.config
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.exe
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.pdb
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy_DEMO.Form1.resources
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy_DEMO.Properties.Resources.resources
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artify DEMO.csproj.GenerateResource.cache
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artify DEMO.csproj.CoreCompileInputs.cache
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy DEMO.exe
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy DEMO.pdb
+D:\Users\11g23\source\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artify DEMO.csproj.AssemblyReference.cache

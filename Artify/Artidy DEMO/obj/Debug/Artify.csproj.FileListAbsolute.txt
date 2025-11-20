@@ -1,0 +1,10 @@
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.exe.config
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.exe
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.pdb
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artify.csproj.AssemblyReference.cache
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy_DEMO.Form1.resources
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy_DEMO.Properties.Resources.resources
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artify.csproj.GenerateResource.cache
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artify.csproj.CoreCompileInputs.cache
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy DEMO.exe
+C:\Users\satis\OneDrive\Документи\Visual Studio 2019\repos\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy DEMO.pdb

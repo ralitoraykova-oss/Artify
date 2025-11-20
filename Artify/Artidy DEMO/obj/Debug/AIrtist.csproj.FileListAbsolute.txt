@@ -1,0 +1,10 @@
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.exe.config
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.exe
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\bin\Debug\Artidy DEMO.pdb
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\obj\Debug\AIrtist.csproj.AssemblyReference.cache
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy_DEMO.Form1.resources
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy_DEMO.Properties.Resources.resources
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\obj\Debug\AIrtist.csproj.GenerateResource.cache
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\obj\Debug\AIrtist.csproj.CoreCompileInputs.cache
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy DEMO.exe
+C:\Users\satis\Downloads\Artidy DEMO\Artidy DEMO\obj\Debug\Artidy DEMO.pdb
